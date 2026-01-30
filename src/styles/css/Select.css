@@ -1,0 +1,61 @@
+@charset "UTF-8";
+.select-group {
+  position: relative;
+  margin: 1.5rem 0;
+  width: 200px;
+}
+
+.departement-select {
+  width: 470px;
+}
+
+.select-group select {
+  width: 100%;
+  padding: 1rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: none;
+  outline: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+/* Flèche custom */
+.select-group::after {
+  content: "▾";
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #555;
+}
+
+/* Label */
+.select-group label {
+  position: absolute;
+  top: 50%;
+  left: 0.75rem;
+  transform: translateY(-50%);
+  color: #999;
+  pointer-events: none;
+  background: white;
+  padding: 0 0.25rem;
+  transition: 0.2s ease;
+}
+
+/* Focus */
+.select-group select:focus {
+  border-color: #3f51b5;
+}
+
+/* Floating label */
+.select-group select:focus + label,
+.select-group select:not([value=""]) + label {
+  top: 0;
+  font-size: 0.75rem;
+  color: #3f51b5;
+}
+
+/*# sourceMappingURL=Select.css.map */

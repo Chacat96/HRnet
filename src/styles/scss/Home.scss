@@ -1,0 +1,83 @@
+.home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    &__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        padding: 20px 50px;
+        background-color: #000;
+        color: white;
+        margin-bottom : 20px ;
+    }
+
+    &__containerHome {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 60%;
+
+        &__form {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+
+            &__container {
+                display: flex;
+                align-items: center;
+                flex-direction: column;
+                justify-content: space-between;
+                width: 100%;
+
+                &__box {
+                    display: flex;
+                    gap : 20px;
+                }
+            }
+
+            &__button {
+                background-color: #000;
+                color: white;
+                font-size: 18px;
+                padding: 10px 20px;
+                width: 250px;
+                height: 58px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                margin-top: 20px;
+                margin-bottom: 50px;
+            }
+        }
+
+        &__adress {
+            position: relative;
+            border: 1px solid #000;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+
+            &__box {
+                display: flex;
+                gap : 20px;
+            }
+        }
+            &__adress::before {
+                content: attr(data-label);
+                position: absolute;
+                top: 0;
+                left: 1rem;
+                transform: translateY(-50%);
+                background: #fff;
+                padding: 0 0.5rem;
+                font-size: 0.9rem;
+                font-weight: 600;
+            }
+    }
+}
