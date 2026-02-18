@@ -9,7 +9,6 @@ const Input = ({ label, type = "text", name, value, onChange }) => {
         value={value}
         onChange={onChange}
         placeholder=" "
-        required
       />
       <label>{label}</label>
     </div>

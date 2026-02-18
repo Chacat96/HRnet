@@ -41,7 +41,7 @@ button {
 /* Lists */
 ul,
 ol {
-  list-style: none;
+  /* list-style: none; */
 }
 
 /* Links */

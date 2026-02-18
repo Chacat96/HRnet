@@ -1,0 +1,30 @@
+.table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 2rem;
+  padding: 20px 50px;
+}
+.table__controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.table__footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+/*# sourceMappingURL=Tables.css.map */

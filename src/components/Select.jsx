@@ -1,12 +1,23 @@
 import "../styles/css/Select.css";
 
-const Select = ({ label, name, options, className = "" }) => {
+const Select = ({
+  label,
+  name,
+  options,
+  value,
+  onChange,
+  className = ""
+}) => {
   return (
     <div className={`select-group ${className}`}>
-      <select name={name} defaultValue="" required>
+      <select
+        name={name}
+        value={value}
+        onChange={onChange}
+      >
         <option value="" disabled hidden></option>
 
-        {options.map((option, index) => {
+        {options.map((option) => {
           const isObject = typeof option === "object";
 
           return (
@@ -26,4 +37,3 @@ const Select = ({ label, name, options, className = "" }) => {
 };
 
 export default Select;
-
