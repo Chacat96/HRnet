@@ -7,16 +7,16 @@ import Modal from '../components/Modal';
 
 const Home = () => {
     const [formData, setFormData] = useState({
-        first_name: "",
-        last_name: "",
+        firstName: "",
+        lastName: "",
         dateOfBirth: "",
-        dateStart: "",
+        startDate: "",
         street: "",
         city: "",
         state: "",
-        zipcode: "",
+        zipCode: "",
         department: ""
-    });
+    });    
     
     const [modal, setModal] = useState({
         isOpen: false,
@@ -33,15 +33,8 @@ const Home = () => {
 
     const validateForm = () => {
         const requiredFields = [
-          "first_name",
-          "last_name",
-          "dateOfBirth",
-          "dateStart",
-          "street",
-          "city",
-          "state",
-          "zipcode",
-          "department"
+            "firstName", "lastName", "dateOfBirth", "startDate",
+            "street", "city", "state", "zipCode", "department"
         ];
       
         const emptyFields = requiredFields.filter(
@@ -81,14 +74,14 @@ const Home = () => {
         });
       
         setFormData({
-          first_name: "",
-          last_name: "",
+          firstName: "",
+          lastName: "",
           dateOfBirth: "",
-          dateStart: "",
+          startDate: "",
           street: "",
           city: "",
           state: "",
-          zipcode: "",
+          zipNode: "",
           department: ""
         });
       };
@@ -116,17 +109,17 @@ const Home = () => {
                             <Input 
                                 label="First name" 
                                 type="text" 
-                                name="first_name" 
+                                name="firstName" 
                                 placeholder="First name"
-                                value={formData.first_name}
+                                value={formData.firstName}
                                 onChange={handleChange}
                             />
                             <Input 
                                 label="Last name" 
                                 type="text" 
-                                name="last_name" 
+                                name="lastName" 
                                 placeholder="Last name"
-                                value={formData.last_name}
+                                value={formData.lastName}
                                 onChange={handleChange}
                             />
                         </div>
@@ -142,9 +135,9 @@ const Home = () => {
                             <Input 
                                 label="Start Date" 
                                 type="date" 
-                                name="dateStart" 
+                                name="startDate" 
                                 placeholder="Start Date"
-                                value={formData.dateStart}
+                                value={formData.startDate}
                                 onChange={handleChange}
                             />
                         </div>
@@ -179,8 +172,8 @@ const Home = () => {
                             <Input 
                                 label="Zip Code" 
                                 type="text" 
-                                name="zipcode"
-                                value={formData.zipcode}
+                                name="zipCode"
+                                value={formData.zipCode}
                                 onChange={handleChange}
                             />
                         </div>
