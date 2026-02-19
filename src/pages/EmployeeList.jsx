@@ -1,14 +1,10 @@
 import { useState, useEffect } from "react";
 import Table from "../components/Tables";
 import "../styles/css/EmployeeList.css";
+import { useEmployees } from "../context/EmployeeContext";
 
 const EmployeeList = () => {
-  const [employees, setEmployees] = useState([]);
-
-  useEffect(() => {
-    const stored = JSON.parse(localStorage.getItem("employees")) || [];
-    setEmployees(stored);
-  }, []);
+  const { employees } = useEmployees();
 
   const columns = [
     { Header: "First Name", accessor: "firstName" },

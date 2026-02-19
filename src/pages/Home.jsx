@@ -4,6 +4,7 @@ import states from '../data/states';
 import '../styles/css/Home.css';
 import { useState } from 'react';
 import Modal from '../components/Modal';
+import { useEmployees } from '../context/EmployeeContext';
 
 const Home = () => {
     const [formData, setFormData] = useState({
@@ -22,6 +23,7 @@ const Home = () => {
         isOpen: false,
         message: ""
     });
+    const { addEmployee } = useEmployees();
 
     const handleChange = (e) => {
         const { name, value } = e.target;
@@ -62,11 +64,7 @@ const Home = () => {
           return;
         }
       
-        const employees = JSON.parse(localStorage.getItem("employees")) || [];
-        localStorage.setItem(
-          "employees",
-          JSON.stringify([...employees, formData])
-        );
+        addEmployee(formData);
       
         setModal({
           isOpen: true,
@@ -81,7 +79,7 @@ const Home = () => {
           street: "",
           city: "",
           state: "",
-          zipNode: "",
+          zipCode: "",
           department: ""
         });
       };
