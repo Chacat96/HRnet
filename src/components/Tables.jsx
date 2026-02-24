@@ -47,7 +47,7 @@ const Table = ({ data, columns }) => {
         </label>
 
         <label>
-          Search:{" "}
+          Search :{" "}
           <input
             type="text"
             value={search}

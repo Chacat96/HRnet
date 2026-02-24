@@ -7,6 +7,7 @@ import Modal from '../components/Modal';
 import { useEmployees } from '../context/EmployeeContext';
 import CustomSelect from 'react-floating-select';
 import 'react-floating-select/dist/react-floating-select.css';
+import DateInput from '../components/Date';
 
 const Home = () => {
     const [formData, setFormData] = useState({
@@ -124,7 +125,7 @@ const Home = () => {
                             />
                         </div>
                         <div className='home__containerHome__form__container__box'>
-                            <Input 
+                            <DateInput 
                                 label="Date of Birth" 
                                 type="date" 
                                 name="dateOfBirth" 
@@ -132,7 +133,7 @@ const Home = () => {
                                 value={formData.dateOfBirth}
                                 onChange={handleChange}
                             />
-                            <Input 
+                            <DateInput 
                                 label="Start Date" 
                                 type="date" 
                                 name="startDate" 
@@ -162,13 +163,13 @@ const Home = () => {
                         </div>
 
                         <div className='home__containerHome__adress__box'>
-                        <CustomSelect
-    label="State"
-    name="state"
-    options={states}
-    value={formData.state}
-    onChange={handleChange}
-/>
+                            <CustomSelect
+                                label="State"
+                                name="state"
+                                options={states}
+                                value={formData.state}
+                                onChange={handleChange}
+                            />
                             <Input 
                                 label="Zip Code" 
                                 type="text" 
@@ -177,17 +178,16 @@ const Home = () => {
                                 onChange={handleChange}
                             />
                         </div>
-
                     </div>
 
                     <CustomSelect
-    className='departement-select'
-    label="Department"
-    name="department"
-    value={formData.department}
-    onChange={handleChange}
-    options={["Sales", "Marketing", "Engineering", "Human Resources", "Legal"]}
-/>
+                        className='departement-select'
+                        label="Department"
+                        name="department"
+                        value={formData.department}
+                        onChange={handleChange}
+                        options={["Sales", "Marketing", "Engineering", "Human Resources", "Legal"]}
+                    />
 
                     <button className='home__containerHome__form__button'>Save</button>
                 </form>
