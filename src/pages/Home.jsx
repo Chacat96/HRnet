@@ -28,6 +28,7 @@ const Home = () => {
     });
     const { addEmployee } = useEmployees();
 
+    // Handle form changes for all inputs
     const handleChange = (e) => {
         const { name, value } = e.target;
         setFormData((prev) => ({
@@ -36,6 +37,7 @@ const Home = () => {
         }));
     };
 
+    // Validate required fields before submitting employee to context
     const validateForm = () => {
         const requiredFields = [
             "firstName", "lastName", "dateOfBirth", "startDate",
@@ -53,7 +55,7 @@ const Home = () => {
         return null;
       };
       
-
+      // Handle form submission
       const handleSubmit = (e) => {
         e.preventDefault();
       
@@ -86,7 +88,6 @@ const Home = () => {
           department: ""
         });
       };
-      
       
     return (
         <main className='home'>

@@ -7,6 +7,7 @@ export const EmployeeProvider = ({ children }) => {
         JSON.parse(localStorage.getItem("employees")) || []
     );
 
+    // Add employee to state and localStorage
     const addEmployee = (employee) => {
         const updated = [...employees, employee];
         setEmployees(updated);

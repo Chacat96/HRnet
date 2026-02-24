@@ -5,7 +5,8 @@ import { useEmployees } from "../context/EmployeeContext";
 
 const EmployeeList = () => {
   const { employees } = useEmployees();
-  
+
+  // Define columns
   const columns = [
     { Header: "First Name", accessor: "firstName" },
     { Header: "Last Name", accessor: "lastName" },

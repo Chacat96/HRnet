@@ -1,6 +1,6 @@
 import "../styles/css/Modal.css";
 
-const Modal = ({ isOpen, message, onClose, autoCloseDelay }) => {
+const Modal = ({ isOpen, message, onClose }) => {
     if (!isOpen) return null;
   
     const isError = Array.isArray(message);
