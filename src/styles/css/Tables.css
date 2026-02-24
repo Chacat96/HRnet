@@ -31,4 +31,19 @@ th, td {
   text-align: left;
 }
 
+th {
+  cursor: pointer;
+  user-select: none;
+}
+
+.sort-icons {
+  display: inline-flex;
+  flex-direction: column;
+  margin-left: 6px;
+  font-size: 0.6rem;
+  line-height: 1;
+  gap: 1px;
+  vertical-align: middle;
+}
+
 /*# sourceMappingURL=Tables.css.map */

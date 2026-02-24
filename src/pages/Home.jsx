@@ -172,7 +172,7 @@ const Home = () => {
                             />
                             <Input 
                                 label="Zip Code" 
-                                type="text" 
+                                type="number" 
                                 name="zipCode"
                                 value={formData.zipCode}
                                 onChange={handleChange}
